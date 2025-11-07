@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AI Resume & Cover Letter Generator</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="container">
+    <h1>AI Resume & Cover Letter Generator</h1>
+    <form id="generatorForm">
+      <input type="text" name="name" placeholder="Your Name" required />
+      <input type="text" name="jobTitle" placeholder="Target Job Title" required />
+      <textarea name="skills" placeholder="List your skills" required></textarea>
+      <textarea name="experience" placeholder="Brief work experience" required></textarea>
+      <select name="type">
+        <option value="resume">Resume</option>
+        <option value="cover">Cover Letter</option>
+      </select>
+      <button type="submit">Generate</button>
+    </form>
+    <div id="output"></div>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>
